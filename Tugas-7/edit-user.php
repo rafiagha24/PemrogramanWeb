@@ -22,11 +22,11 @@ if (!$user) {
 
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edit Data User | Pertemuan 7</title>
+    <title>Edit Akun | SMA Insan Cendekia Mandiri</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
         .edit-page {
@@ -57,12 +57,12 @@ if (!$user) {
                                 <!-- Tombol Kembali -->
                                 <div class="mb-4">
                                     <a href="list-users.php" class="text-decoration-none text-muted small">
-                                        &larr; Kembali ke Preview Tabel
+                                        &larr; Kembali ke Data Akun
                                     </a>
                                 </div>
 
-                                <h3 class="edit-heading mb-1">Edit Data Pengguna</h3>
-                                <p class="text-muted small mb-4">Perbarui informasi user di bawah ini</p>
+                                <h3 class="edit-heading mb-1">Edit Akun Pengguna</h3>
+                                <p class="text-muted small mb-4">Perbarui informasi akun di bawah ini</p>
 
                                 <?php if (isset($_GET['error']) && $_GET['error'] == 'email_exists'): ?>
                                     <div class="alert alert-danger alert-dismissible fade show" role="alert">

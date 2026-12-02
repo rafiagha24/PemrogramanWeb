@@ -9,11 +9,11 @@ $total_users = mysqli_num_rows($query);
 
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Data Users | Pertemuan 7</title>
+    <title>Data Akun | SMA Insan Cendekia Mandiri</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
@@ -23,15 +23,15 @@ $total_users = mysqli_num_rows($query);
 <header class="bg-primary text-white p-3 shadow-sm">
     <div class="container d-flex justify-content-between align-items-center">
         <div>
-            <h2 class="mb-0">Pertemuan 7</h2>
+            <h2 class="mb-0">SMA Insan Cendekia Mandiri</h2>
             <nav class="mt-2">
-                <a href="index.php" class="btn btn-outline-light btn-sm me-2">Home</a>
-                <a href="list-users.php" class="btn btn-light btn-sm me-2">Data Users</a>
-                <a href="register.php" class="btn btn-outline-light btn-sm">Register Baru</a>
+                <a href="index.php" class="btn btn-outline-light btn-sm me-2">Beranda</a>
+                <a href="list-users.php" class="btn btn-light btn-sm me-2">Data Akun</a>
+                <a href="register.php" class="btn btn-outline-light btn-sm">Tambah Akun</a>
             </nav>
         </div>
         <div>
-            <a href="login.php" class="btn btn-warning btn-sm fw-semibold">Login</a>
+            <a href="login.php" class="btn btn-warning btn-sm fw-semibold">Masuk</a>
         </div>
     </div>
 </header>
@@ -61,11 +61,11 @@ $total_users = mysqli_num_rows($query);
     <div class="card shadow-sm border-0 mb-4">
         <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
             <div>
-                <h4 class="mb-0 fw-bold text-dark">Daftar Pengguna (Users)</h4>
+                <h4 class="mb-0 fw-bold text-dark">Daftar Akun Pengguna</h4>
                 <small class="text-muted">Total terdaftar: <strong><?php echo $total_users; ?></strong> pengguna</small>
             </div>
             <a href="register.php" class="btn btn-success btn-sm">
-                + Tambah User Baru
+                + Tambah Akun
             </a>
         </div>
 
@@ -127,8 +127,8 @@ $total_users = mysqli_num_rows($query);
         </div>
 
         <div class="card-footer bg-white d-flex justify-content-between align-items-center py-3">
-            <span class="text-muted small">Menampilkan <?php echo $total_users; ?> data</span>
-            <a href="index.php" class="btn btn-outline-secondary btn-sm">&larr; Kembali ke Home</a>
+            <span class="text-muted small">SMA Insan Cendekia Mandiri · <?php echo $total_users; ?> akun</span>
+            <a href="index.php" class="btn btn-outline-secondary btn-sm">&larr; Kembali ke Beranda</a>
         </div>
     </div>
 </div>
@@ -137,12 +137,11 @@ $total_users = mysqli_num_rows($query);
 <footer class="bg-dark text-white py-3 mt-auto">
     <div class="container d-flex justify-content-between">
         <div>
-            <small>&copy; 2024 Rafi Atha Maulana. All rights reserved.</small>
+            <small>&copy; 2026 SMA Insan Cendekia Mandiri.</small>
         </div>
         <div>
-            <a href="#" class="text-white me-3">Privacy</a>
-            <a href="#" class="text-white me-3">Terms</a>
-            <a href="#" class="text-white">Support</a>
+            <a href="index.php#profil" class="text-white me-3">Profil</a>
+            <a href="index.php#informasi" class="text-white">Informasi</a>
         </div>
     </div>
 </footer>

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
+    <title>Masuk | SMA Insan Cendekia Mandiri</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
         .login {
@@ -44,7 +44,7 @@
                                     </a>
                                 </div>
 
-                                <h3 class="login-heading mb-4">Welcome back!</h3>
+                                <h3 class="login-heading mb-4">Portal SMA Insan Cendekia Mandiri</h3>
 
                                 <!-- Notifikasi error -->
                                 <?php if (isset($_GET['error'])): ?>
@@ -58,26 +58,25 @@
                                 <form action="proses-login.php" method="POST">
                                     <div class="form-floating mb-3">
                                         <input type="email" class="form-control" id="floatingInput" name="email" placeholder="name@example.com" required>
-                                        <label for="floatingInput">Email address</label>
+                                        <label for="floatingInput">Alamat email</label>
                                     </div>
                                     <div class="form-floating mb-3">
                                         <input type="password" class="form-control" id="floatingPassword" name="password" placeholder="Password" required>
-                                        <label for="floatingPassword">Password</label>
+                                        <label for="floatingPassword">Kata sandi</label>
                                     </div>
 
                                     <div class="form-check mb-3">
                                         <input class="form-check-input" type="checkbox" value="" id="rememberPasswordCheck">
                                         <label class="form-check-label" for="rememberPasswordCheck">
-                                            Remember password
+                                            Ingat saya
                                         </label>
                                     </div>
 
                                     <div class="d-grid gap-2">
-                                        <button class="btn btn-lg btn-primary btn-login text-uppercase fw-bold mb-2" type="submit" name="login">Sign in</button>
+                                        <button class="btn btn-lg btn-primary btn-login fw-bold mb-2" type="submit" name="login">Masuk</button>
 
                                         <div class="text-center">
-                                            <a class="small me-3" href="#">Forgot password?</a>
-                                            <a class="small" href="register.php">Don't have an account? Sign up</a>
+                                            <a class="small" href="register.php">Belum punya akun? Daftar</a>
                                         </div>
                                     </div>
 

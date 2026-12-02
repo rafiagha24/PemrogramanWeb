@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pertemuan 7</title>
+<title>SMA Insan Cendekia Mandiri</title>
 <!-- Bootstrap CSS -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
@@ -13,16 +13,15 @@
 <header class="bg-primary text-white p-3">
 <div class="container d-flex justify-content-between align-items-center">
 <div>
-<h2 class="mb-0">Pertemuan 7</h2>
+<h2 class="mb-0">SMA Insan Cendekia Mandiri</h2>
 <nav class="mt-2">
-<a href="index.php" class="btn btn-light btn-sm me-2">Home</a>
-<a href="list-users.php" class="btn btn-outline-light btn-sm me-2">Data Users</a>
-<a href="#" class="btn btn-outline-light btn-sm me-2">About</a>
-<a href="#" class="btn btn-outline-light btn-sm">Contact</a>
+<a href="index.php" class="btn btn-light btn-sm me-2">Beranda</a>
+<a href="#profil" class="btn btn-outline-light btn-sm me-2">Profil</a>
+<a href="#informasi" class="btn btn-outline-light btn-sm">Informasi</a>
 </nav>
 </div>
 <div>
-<a href="list-users.php" class="btn btn-warning btn-sm fw-semibold">Lihat Tabel Users &rarr;</a>
+<a href="login.php" class="btn btn-warning btn-sm fw-semibold">Portal Sekolah &rarr;</a>
 </div>
 </div>
 </header>
@@ -64,51 +63,49 @@
 <div class="row">
 
 <!-- Konten -->
-<main class="col-md-9">
-<h3 class="fw-bold mb-3">Konten</h3>
+<main class="col-12">
+<h3 class="fw-bold mb-2">Selamat Datang</h3>
+<p class="text-muted mb-4">SMA Insan Cendekia Mandiri mendukung tumbuhnya generasi yang berilmu, berkarakter, dan mandiri.</p>
 <div class="row">
 <div class="col-md-4 mb-3">
-<div class="card bg-dark text-white h-100">
+<div class="card shadow-sm h-100">
 <div class="card-body">
-<h5 class="card-title">Login</h5>
-<p class="card-text">Click here to log in to your account. Benefit of login is to access many things.</p>
-<a href="login.php" class="btn btn-primary">Login</a>
+<h5 class="card-title">Portal Sekolah</h5>
+<p class="card-text">Masuk ke akun Anda untuk melanjutkan.</p>
+<a href="login.php" class="btn btn-primary">Masuk</a>
 </div>
 </div>
 </div>
 <div class="col-md-4 mb-3">
-<div class="card bg-dark text-white h-100">
+<div class="card shadow-sm h-100">
 <div class="card-body">
-<h5 class="card-title">Register</h5>
-<p class="card-text">If you don't have an account yet, click here to create a new one.</p>
-<a href="register.php" class="btn btn-success">Register</a>
+<h5 class="card-title">Buat Akun</h5>
+<p class="card-text">Buat akun untuk mengakses layanan portal sekolah.</p>
+<a href="register.php" class="btn btn-success">Daftar</a>
 </div>
 </div>
 </div>
 <div class="col-md-4 mb-3">
-<div class="card bg-dark text-white h-100">
+<div class="card shadow-sm h-100">
 <div class="card-body">
-<h5 class="card-title">Data Users</h5>
-<p class="card-text">Lihat preview tabel seluruh data user yang terdaftar, edit atau kelola.</p>
-<a href="list-users.php" class="btn btn-info text-white">Lihat Tabel</a>
+<h5 class="card-title">Lingkungan Belajar</h5>
+<p class="card-text">Kami percaya pendidikan berkembang melalui ilmu, karakter, dan kemandirian.</p>
+<a href="#profil" class="btn btn-outline-primary">Kenali Sekolah</a>
 </div>
 </div>
 </div>
 </div>
 
-<div class="card bg-dark text-white mt-3">
+<div class="card shadow-sm mt-3" id="profil">
 <div class="card-body">
-<h5 class="card-title">Main Article</h5>
-<p class="card-text">
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.<br>
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni
-dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia
-dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore
-et dolore magnam aliquam quaerat voluptatem. lorem ipsum dolor sit amet, consectetur adipiscing elit,
-sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-</p>
+<h5 class="card-title">Profil Sekolah</h5>
+<p class="card-text mb-0">Selamat datang di SMA Insan Cendekia Mandiri. Kami berkomitmen menghadirkan pendidikan yang mendorong siswa untuk terus belajar, mengembangkan potensi, dan membangun karakter positif.</p>
+</div>
+</div>
+<div class="card shadow-sm mt-3" id="informasi">
+<div class="card-body">
+<h5 class="card-title">Informasi Sekolah</h5>
+<p class="card-text mb-0">Untuk informasi lebih lanjut, silakan hubungi pihak sekolah atau gunakan Portal Sekolah.</p>
 </div>
 </div>
 </main>
@@ -120,12 +117,11 @@ sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 <footer class="bg-dark text-white py-3">
 <div class="container d-flex justify-content-between">
 <div>
-<small>&copy; 2024 Rafi Atha Maulana. All rights reserved.</small>
+<small>&copy; 2026 SMA Insan Cendekia Mandiri.</small>
 </div>
 <div>
-<a href="#" class="text-white me-3">Privacy</a>
-<a href="#" class="text-white me-3">Terms</a>
-<a href="#" class="text-white">Support</a>
+<a href="#profil" class="text-white me-3">Profil</a>
+<a href="#informasi" class="text-white">Informasi</a>
 </div>
 </div>
 </footer>

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Register</title>
+    <title>Daftar | SMA Insan Cendekia Mandiri</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
         .register {
@@ -44,7 +44,7 @@
                                     </a>
                                 </div>
 
-                                <h3 class="register-heading mb-4">Create an account!</h3>
+                                <h3 class="register-heading mb-4">Buat Akun Portal Sekolah</h3>
 
                                 <!-- Notifikasi error -->
                                 <?php if (isset($_GET['error'])): ?>
@@ -61,37 +61,37 @@
                                 <!-- Sign Up Form -->
                                 <form action="proses-register.php" method="POST">
                                     <div class="form-floating mb-3">
-                                        <input type="text" class="form-control" id="floatingName" name="nama" placeholder="Full Name" required>
-                                        <label for="floatingName">Full Name</label>
+                                        <input type="text" class="form-control" id="floatingName" name="nama" placeholder="Nama Lengkap" required>
+                                        <label for="floatingName">Nama Lengkap</label>
                                     </div>
 
                                     <div class="form-floating mb-3">
-                                        <input type="email" class="form-control" id="floatingInput" name="email" placeholder="name@example.com" required>
-                                        <label for="floatingInput">Email address</label>
+                                        <input type="email" class="form-control" id="floatingInput" name="email" placeholder="nama@email.com" required>
+                                        <label for="floatingInput">Alamat email</label>
                                     </div>
 
                                     <div class="form-floating mb-3">
-                                        <input type="password" class="form-control" id="floatingPassword" name="password" placeholder="Password" required>
-                                        <label for="floatingPassword">Password</label>
+                                        <input type="password" class="form-control" id="floatingPassword" name="password" placeholder="Kata Sandi" required>
+                                        <label for="floatingPassword">Kata sandi</label>
                                     </div>
 
                                     <div class="form-floating mb-3">
-                                        <input type="password" class="form-control" id="floatingConfirmPassword" name="konfirmasi_password" placeholder="Confirm Password" required>
-                                        <label for="floatingConfirmPassword">Confirm Password</label>
+                                        <input type="password" class="form-control" id="floatingConfirmPassword" name="konfirmasi_password" placeholder="Konfirmasi Kata Sandi" required>
+                                        <label for="floatingConfirmPassword">Konfirmasi kata sandi</label>
                                     </div>
 
                                     <div class="form-check mb-3">
                                         <input class="form-check-input" type="checkbox" value="" id="termsCheck" required>
                                         <label class="form-check-label" for="termsCheck">
-                                            I agree to the <a href="#" class="text-decoration-none">Terms &amp; Conditions</a>
+                                            Saya menyetujui <a href="#" class="text-decoration-none">Syarat &amp; Ketentuan</a>
                                         </label>
                                     </div>
 
                                     <div class="d-grid gap-2">
-                                        <button class="btn btn-lg btn-primary btn-register text-uppercase fw-bold mb-2" type="submit" name="daftar">Sign up</button>
+                                        <button class="btn btn-lg btn-primary btn-register fw-bold mb-2" type="submit" name="daftar">Daftar</button>
 
                                         <div class="text-center">
-                                            <a class="small" href="login.php">Already have an account? Sign in</a>
+                                            <a class="small" href="login.php">Sudah punya akun? Masuk</a>
                                         </div>
                                     </div>
 
