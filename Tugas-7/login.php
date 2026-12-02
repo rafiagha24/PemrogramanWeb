@@ -36,24 +36,32 @@
                     <div class="container">
                         <div class="row">
                             <div class="col-md-9 col-lg-8 mx-auto">
-                                
-                                <!-- Tombol Kembali (Atas) -->
+
+                                <!-- Tombol Kembali -->
                                 <div class="mb-4">
-                                    <a href="index.html" class="text-decoration-none text-muted small">
+                                    <a href="index.php" class="text-decoration-none text-muted small">
                                         &larr; Kembali ke Beranda
                                     </a>
                                 </div>
 
                                 <h3 class="login-heading mb-4">Welcome back!</h3>
 
+                                <!-- Notifikasi error -->
+                                <?php if (isset($_GET['error'])): ?>
+                                    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                                        Email atau password salah.
+                                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                                    </div>
+                                <?php endif; ?>
+
                                 <!-- Sign In Form -->
-                                <form>
+                                <form action="proses-login.php" method="POST">
                                     <div class="form-floating mb-3">
-                                        <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com" required>
+                                        <input type="email" class="form-control" id="floatingInput" name="email" placeholder="name@example.com" required>
                                         <label for="floatingInput">Email address</label>
                                     </div>
                                     <div class="form-floating mb-3">
-                                        <input type="password" class="form-control" id="floatingPassword" placeholder="Password" required>
+                                        <input type="password" class="form-control" id="floatingPassword" name="password" placeholder="Password" required>
                                         <label for="floatingPassword">Password</label>
                                     </div>
 
@@ -65,11 +73,11 @@
                                     </div>
 
                                     <div class="d-grid gap-2">
-                                        <button class="btn btn-lg btn-primary btn-login text-uppercase fw-bold mb-2" type="submit">Sign in</button>
-                                        
+                                        <button class="btn btn-lg btn-primary btn-login text-uppercase fw-bold mb-2" type="submit" name="login">Sign in</button>
+
                                         <div class="text-center">
                                             <a class="small me-3" href="#">Forgot password?</a>
-                                            <a class="small" href="register.html">Don't have an account? Sign up</a>
+                                            <a class="small" href="register.php">Don't have an account? Sign up</a>
                                         </div>
                                     </div>
 
@@ -81,5 +89,7 @@
             </div>
         </div>
     </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
